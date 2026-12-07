@@ -15,9 +15,9 @@
     "dist"
   ],
   "dependencies": {
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "fflate": "~0.8.3",
-    "tar-stream": "^3.2.2"
+    "tar-stream": "^3.3.0"
   },
   "devDependencies": {
     "@types/tar-stream": "^3.1.5"
